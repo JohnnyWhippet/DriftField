@@ -83,7 +83,8 @@ which you can download from their site under their terms.
 | Wavetable library | `%TMP%\DriftfieldLibrary` |
 
 These are in your temporary folder (paste a path into Explorer to open it). Windows Storage Sense,
-Disk Cleanup and other clean-up tools may empty it, so back up anything you want to keep.
+Disk Cleanup and other clean-up tools may empty it, so back up anything you want to keep. Plan is to move
+these to %APPDATA%
 
 A DAW project and a preset remember **where** recordings and wavetables are, not the audio, so keep
 those files in place. If one is missing, Driftfield says so: a synth layer plays its built-in wave,
